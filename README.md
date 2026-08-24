@@ -14,6 +14,7 @@
 Experience the live application instantly—no local installation or configuration required:
 
 - **Demo URL:** [https://dev-drain-inbox.pantheonsite.io/wp-admin/admin.php?page=wpwi-inbox](https://dev-drain-inbox.pantheonsite.io/wp-admin/admin.php?page=wpwi-inbox)
+- How to Start : https://darins-inbox-landing.vercel.app/#setup
 - **Demo Credentials:**  
   - **Username:** `demo123`  
   - **Password:** `demo123`
