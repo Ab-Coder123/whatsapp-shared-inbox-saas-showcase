@@ -1,6 +1,6 @@
 # WhatsApp Shared Inbox & CRM Integration (SaaS Showcase)
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-24%2F7%20Online-00D26A?style=for-the-badge&logo=whatsapp&logoColor=white)](https://dev-drain-inbox.pantheonsite.io/wp-admin/admin.php?page=wpwi-inbox)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-24%2F7%20Online-00D26A?style=for-the-badge&logo=whatsapp&logoColor=white)]([https://dev-drain-shaerd-inbox.pantheonsite.io/wp-admin/](https://dev-drain-shaerd-inbox.pantheonsite.io/wp-admin/admin.php?page=wpwi-inbox))
 [![Architecture](https://img.shields.io/badge/Architecture-Decoupled%20REST%20%2F%20EventBus-4F46E5?style=for-the-badge)](#technical-architecture)
 [![Status](https://img.shields.io/badge/Status-Production%20Ready-success?style=for-the-badge)](#core-capabilities)
 
@@ -17,7 +17,7 @@ Experience the live application instantly—no local installation or configurati
 - How to Start : https://darins-inbox-landing.vercel.app/#setup
 - **Demo Credentials:**  
   - **Username:** `demo123`  
-  - **Password:** `demo123`
+  - **Password:** `demo123123`
 
 *Feel free to test sending messages, toggling emojis, managing contacts, assigning conversations, and exploring real-time UI state transitions.*
 
